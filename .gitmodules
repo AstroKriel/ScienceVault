@@ -5,9 +5,9 @@
 	path = kriel-curvature
 	url = git@github.com:AstroKriel/Kriel-curvature.git
 	branch = main
-[submodule "kriel-quokka-mhd"]
-	path = kriel-quokka-mhd
-	url = git@github.com:AstroKriel/Kriel-quokka-mhd.git
+[submodule "kriel-2026-quokka-mhd"]
+	path = kriel-2026-quokka-mhd
+	url = git@github.com:AstroKriel/Kriel2026-quokka-mhd.git
 	branch = main
 [submodule "kriel-ssd-saturation"]
 	path = kriel-ssd-saturation
