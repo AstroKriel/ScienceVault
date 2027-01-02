@@ -1,22 +1,22 @@
 [submodule "kriel-2026-ssd-nonlinear"]
 	path = kriel-2026-ssd-nonlinear
-	url = git@github.com:AstroKriel/Kriel-2026-ssd-nonlinear.git
+	url = ../Kriel-2026-ssd-nonlinear.git
 [submodule "kriel-curvature"]
 	path = kriel-curvature
-	url = git@github.com:AstroKriel/Kriel-curvature.git
+	url = ../Kriel-curvature.git
 	branch = main
 [submodule "kriel-2026-quokka-mhd"]
 	path = kriel-2026-quokka-mhd
-	url = git@github.com:AstroKriel/Kriel-2026-quokka-mhd.git
+	url = ../Kriel-2026-quokka-mhd.git
 	branch = main
 [submodule "kriel-ssd-saturation"]
 	path = kriel-ssd-saturation
-	url = git@github.com:AstroKriel/Kriel-ssd-saturation.git
+	url = ../Kriel-ssd-saturation.git
 	branch = main
 [submodule "kriel-2026-phd-thesis"]
 	path = kriel-2026-phd-thesis
-	url = git@github.com:AstroKriel/Kriel-2026-phd-thesis.git
+	url = ../Kriel-2026-phd-thesis.git
 [submodule "kriel-galactic-dynamos"]
 	path = kriel-galactic-dynamos
-	url = git@github.com:AstroKriel/Kriel-galactic-dynamos.git
+	url = ../Kriel-galactic-dynamos.git
 	branch = main
