@@ -5,6 +5,7 @@
 	path = kriel-curvature
 	url = ../Kriel-curvature.git
 	branch = main
+	update = none
 [submodule "kriel-2026-quokka-mhd"]
 	path = kriel-2026-quokka-mhd
 	url = ../Kriel-2026-quokka-mhd.git
@@ -13,6 +14,7 @@
 	path = kriel-ssd-saturation
 	url = ../Kriel-ssd-saturation.git
 	branch = main
+	update = none
 [submodule "kriel-2026-phd-thesis"]
 	path = kriel-2026-phd-thesis
 	url = ../Kriel-2026-phd-thesis.git
@@ -20,3 +22,4 @@
 	path = kriel-galactic-dynamos
 	url = ../Kriel-galactic-dynamos.git
 	branch = main
+	update = none
